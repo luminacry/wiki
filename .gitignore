@@ -1,0 +1,17 @@
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+vitepress-dev*.log
+_screenshots/
+.playwright-mcp/
